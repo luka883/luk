@@ -20,9 +20,7 @@
 
 ## 📫 Contact
 
-- **GitHub:** https://github.com/YOUR_USERNAME
-- **Email:** YOUR_EMAIL@example.com
+- **GitHub:** https://github.com/luka883
+- **Email: lukacecxladz@gmail.com
 
----
 
-⭐ Thanks for visiting my profile!
