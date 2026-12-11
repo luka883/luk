@@ -1,4 +1,4 @@
-# luk 
+# luka
 # 👋 Hello, I'm LUKA TSETSKLADZE
 
 ### 💻 About Me
